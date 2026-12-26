@@ -1,72 +1,157 @@
-# 👋 Hi, I'm Shantanu Dongare!
+ <!-- PROFILE README: SHANTANU DONGARE -->
 
-### 🎓 Master's Student in Data Science | AI & Machine Learning Enthusiast
+<div align="center">
 
-I'm currently pursuing my **Master's in Data Science at HAW Kiel, Germany**.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0F766E,100:0284C7&height=220&section=header&text=Shantanu%20Dongare&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20ARTIFICIAL%20INTELLIGENCE%20%7C%20SOFTWARE%20DEVELOPMENT&descAlignY=60&descSize=13" width="100%" alt="Shantanu Dongare profile banner"/>
 
-I enjoy building AI-powered applications, exploring data-driven solutions and developing practical software projects.
+# Hey, I'm Shantanu Dongare 👋
+
+### MSc Data Science Student | AI & Machine Learning Enthusiast | Developer
+
+<a href="https://www.linkedin.com/in/shantanu-dongare-472a97249/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/ShantanuDongare11">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=ShantanuDongare11&style=for-the-badge&color=0F766E&label=PROFILE+VIEWS" alt="Profile views"/>
+
+</div>
 
 ---
 
-## 🌟 About Me
+## 👨‍💻 About Me
 
-- 🎓 MSc Data Science student at HAW Kiel, Germany.
-- 🤖 Interested in Artificial Intelligence, Machine Learning and Generative AI.
-- 💻 Passionate about Python and Full-Stack Development.
-- 🚀 Exploring Cloud Computing, Docker and Kubernetes.
-- 🌱 Always learning and building new things.
+I'm a **Master's student in Data Science at HAW Kiel, Germany**, with a Bachelor's degree in **Artificial Intelligence and Data Science**.
 
-## 🛠️ Tech Stack
+I'm interested in the intersection of data, artificial intelligence and software engineering. I enjoy transforming ideas into practical applications and continuously exploring technologies that solve real-world problems.
 
-**Programming Languages**
+- 🎓 **Education:** M.Sc. Data Science — HAW Kiel, Germany
+- 🧠 **Interests:** Artificial Intelligence, Machine Learning, Generative AI and Data Science
+- 💻 **Development:** Python, JavaScript, React and Node.js
+- 📊 **Data:** Data analysis, visualization and machine learning
+- ⚙️ **Engineering:** REST APIs, databases, Docker and Kubernetes
+- 🌱 **Mindset:** Learn continuously, build practically and improve every day.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+---
 
-**Frontend & Backend**
+## 🛠️ Technology Stack
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+<div align="center">
 
-**Data Science & Tools**
+### Programming Languages
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,javascript,sql&theme=dark" alt="Python, JavaScript and SQL"/>
 
-**DevOps**
+### AI, Data Science & Analytics
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<img src="https://skillicons.dev/icons?i=pandas,numpy,sklearn,matplotlib&theme=dark" alt="Data Science tools"/>
+
+### Frontend & Backend Development
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=dark" alt="Development technologies"/>
+
+### DevOps & Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,vscode&theme=dark" alt="Developer tools"/>
+
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-- [AI Resume Builder & Interview Assistant](https://github.com/ShantanuDongare11/AI-resume-builder-interview-assistant)
-- [Flight Dashboard](https://github.com/ShantanuDongare11/FlightDashboardProject)
-- [MarKRITIS](https://github.com/Project-MarKRITIS/markritis)
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 AI Resume Builder & Interview Assistant
+
+An AI-powered full-stack application designed to analyse resumes and job descriptions, generate interview preparation reports and support resume PDF generation.
+
+**Tech Stack**
+
+React · Node.js · Express · MongoDB · Google Gemini API
+
+<a href="https://github.com/ShantanuDongare11/AI-resume-builder-interview-assistant">View Project →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### ✈️ Flight Dashboard
+
+A flight departure dashboard project that presents flight information through data-oriented visualizations.
+
+**Tech Stack**
+
+Python · Streamlit · Tableau
+
+<a href="https://github.com/ShantanuDongare11/FlightDashboardProject">View Project →</a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🧭 MarKRITIS
+
+A collaborative software development project built as part of a project team.
+
+**Project Repository**
+
+<a href="https://github.com/Project-MarKRITIS/markritis">Explore MarKRITIS →</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ShantanuDongare11&show_icons=true&theme=github_dark)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ShantanuDongare11&layout=compact&theme=github_dark)
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=ShantanuDongare11&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShantanuDongare11&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=ShantanuDongare11&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+</div>
 
 ---
 
-## 🤝 Connect With Me
+## 🎯 Current Focus
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shantanu-dongare-472a97249/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/ShantanuDongare11)
+- Deepening my knowledge of Data Science and Machine Learning.
+- Building practical applications powered by Generative AI.
+- Improving full-stack development and software engineering skills.
+- Exploring cloud computing, containerization and deployment workflows.
+- Developing projects that combine data, AI and real-world applications.
 
 ---
 
-⭐ *Always learning. Always building. Always improving.*
+## 🤝 Let's Connect
+
+I'm always interested in connecting with people passionate about **Data Science, Artificial Intelligence, software development and technology**.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/shantanu-dongare-472a97249/">
+<img src="https://img.shields.io/badge/LinkedIn-Shantanu%20Dongare-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:">
+<img src="https://img.shields.io/badge/GitHub-ShantanuDongare11-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<br/><br/>
+
+### ✨ "Stay curious. Build with purpose. Keep evolving."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:0F766E,100:0F172A&height=110&section=footer" width="100%" alt="Footer banner"/>
+
+</div>
+
