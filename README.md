@@ -81,11 +81,14 @@ I'm interested in the intersection of data, artificial intelligence and software
 
 ### 🤖 AI Resume Builder & Interview Assistant
 
-An AI-powered full-stack application designed to analyse resumes and job descriptions, generate interview preparation reports and support resume PDF generation.
+A full-stack, AI-powered application designed to streamline resume analysis and interview preparation.
 
-**Tech Stack**
+- Integrates AI to analyse resumes and job descriptions.
+- Generates personalized interview preparation reports.
+- Supports resume PDF generation.
+- Provides an integrated application workflow through a web interface.
 
-React · Node.js · Express · MongoDB · Google Gemini API
+**Technologies:** React · Node.js · Express.js · MongoDB · Google Gemini API
 
 <a href="https://github.com/ShantanuDongare11/AI-resume-builder-interview-assistant">View Project →</a>
 
@@ -94,11 +97,13 @@ React · Node.js · Express · MongoDB · Google Gemini API
 
 ### ✈️ Flight Dashboard
 
-A flight dashboard project that presents flight information through data-oriented visualizations.
+A data visualization project focused on presenting flight-related information through an interactive dashboard.
 
-**Tech Stack**
+- Organizes flight information into a structured visual interface.
+- Focuses on clear presentation and accessibility of data.
+- Demonstrates practical dashboard development and data visualization.
 
-Python · Streamlit · Tableau
+**Technologies:** Python · Streamlit · Tableau
 
 <a href="https://github.com/ShantanuDongare11/FlightDashboardProject">View Project →</a>
 
@@ -107,11 +112,15 @@ Python · Streamlit · Tableau
 <tr>
 <td colspan="2" valign="top">
 
-### 🧭 MarKRITIS
+### 🧭 MarKRITIS — Collaborative Project with TKMS
 
-A collaborative software development project built as part of a project team.
+A collaborative project involving work with **TKMS**, developed as part of a team-based academic and industry-oriented project.
 
-**Project Repository**
+- Working collaboratively with the project team on project activities.
+- Contributing to the development and implementation of project work.
+- Gaining experience in collaborative software development and an industry-oriented project environment.
+
+**Collaboration:** TKMS
 
 <a href="https://github.com/Project-MarKRITIS/markritis">Explore MarKRITIS →</a>
 
