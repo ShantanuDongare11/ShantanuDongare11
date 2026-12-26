@@ -8,7 +8,13 @@
 
 ### MSc Data Science Student | AI & Machine Learning Enthusiast | Developer
 
-\<a href="[https://www.linkedin.com/in/shantanu-dongare-472a97249/](https://www.linkedin.com/in/shantanu-dongare-472a97249/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/> \</a> \<a href="[https://github.com/ShantanuDongare11](https://github.com/ShantanuDongare11)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" alt="GitHub"/> \</a> \<img src="[https://komarev.com/ghpvc/?username=ShantanuDongare11&style=for-the-badge&color=0F766E&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=ShantanuDongare11\&style=for-the-badge\&color=0F766E\&label=PROFILE+VIEWS)" alt="Profile views"/>
+\<a href="[https://www.linkedin.com/in/shantanu-dongare-472a97249/](https://www.linkedin.com/in/shantanu-dongare-472a97249/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
+\</a>
+\<a href="[https://github.com/ShantanuDongare11](https://github.com/ShantanuDongare11)">
+\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
+\</a>
+\<img src="[https://komarev.com/ghpvc/?username=ShantanuDongare11&style=for-the-badge&color=0F766E&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=ShantanuDongare11\&style=for-the-badge\&color=0F766E\&label=PROFILE+VIEWS)" alt="Profile views"/>
 
 \</div>
 
@@ -35,32 +41,19 @@ I'm interested in the intersection of data, artificial intelligence and software
 
 ### Programming Languages
 
-\<img src="[https://skillicons.dev/icons?i=python,javascript&theme=dark](https://skillicons.dev/icons?i=python,javascript\&theme=dark)" alt="Python and JavaScript"/> \<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" alt="SQL"/>
+\<img src="[https://skillicons.dev/icons?i=python,javascript,sql&theme=dark](https://skillicons.dev/icons?i=python,javascript,sql\&theme=dark)" alt="Python, JavaScript and SQL"/>
 
-### AI, Machine Learning & Data Science
+### AI, Data Science & Analytics
 
-\<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn"/>
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)" alt="Pandas"/>
-\<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)" alt="NumPy"/>
-\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square\&logo=python\&logoColor=white)" alt="Matplotlib"/>
-\<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square\&logo=python\&logoColor=white)" alt="Seaborn"/>
-\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square\&logo=powerbi\&logoColor=black)" alt="Power BI"/>
-
-**Machine Learning:** Supervised Learning · Unsupervised Learning · Classification · Regression · Clustering · Predictive Modelling · Model Evaluation
-
-**Data Analytics:** Exploratory Data Analysis · Data Cleaning · Data Preprocessing · Feature Engineering · Statistical Analysis · PCA · Data Visualization
-
-### Databases
-
-\<img src="[https://skillicons.dev/icons?i=mysql,mongodb&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb\&theme=dark)" alt="MySQL and MongoDB"/>
+\<img src="[https://skillicons.dev/icons?i=pandas,numpy,sklearn,matplotlib&theme=dark](https://skillicons.dev/icons?i=pandas,numpy,sklearn,matplotlib\&theme=dark)" alt="Data Science tools"/>
 
 ### Frontend & Backend Development
 
-\<img src="[https://skillicons.dev/icons?i=react,nodejs,express&theme=dark](https://skillicons.dev/icons?i=react,nodejs,express\&theme=dark)" alt="React, Node.js and Express"/>
+\<img src="[https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=dark](https://skillicons.dev/icons?i=react,nodejs,express,mongodb\&theme=dark)" alt="Development technologies"/>
 
 ### DevOps & Tools
 
-\<img src="[https://skillicons.dev/icons?i=git,github,docker,kubernetes,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,docker,kubernetes,vscode\&theme=dark)" alt="Git, GitHub, Docker, Kubernetes and VS Code"/>
+\<img src="[https://skillicons.dev/icons?i=git,github,docker,kubernetes,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,docker,kubernetes,vscode\&theme=dark)" alt="Developer tools"/>
 
 \</div>
 
@@ -95,7 +88,10 @@ Python · Streamlit · Tableau
 
 \<a href="[https://github.com/ShantanuDongare11/FlightDashboardProject](https://github.com/ShantanuDongare11/FlightDashboardProject)">View Project →\</a>
 
-\</td> \</tr> \<tr> \<td colspan="2" valign="top">
+\</td>
+\</tr>
+\<tr>
+\<td colspan="2" valign="top">
 
 ### 🧭 MarKRITIS
 
@@ -145,9 +141,7 @@ I'm always interested in connecting with people passionate about **Data Science,
 
 \<a href="[https://www.linkedin.com/in/shantanu-dongare-472a97249/](https://www.linkedin.com/in/shantanu-dongare-472a97249/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Shantanu%20Dongare-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Shantanu%20Dongare-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a>
 
-\<a href="[https://github.com/ShantanuDongare11](https://github.com/ShantanuDongare11)">
-\<img src="[https://img.shields.io/badge/GitHub-ShantanuDongare11-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-ShantanuDongare11-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-\</a>
+\<a href="mailto:"> \<img src="[https://img.shields.io/badge/GitHub-ShantanuDongare11-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-ShantanuDongare11-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a>
 
 \<br/>\<br/>
 
@@ -156,3 +150,4 @@ I'm always interested in connecting with people passionate about **Data Science,
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:0F766E,100:0F172A&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0284C7,50:0F766E,100:0F172A\&height=110\&section=footer)" width="100%" alt="Footer banner"/>
 
 \</div>
+
