@@ -1,75 +1,69 @@
-## 🧠 AI, Machine Learning & Data Science
+## 🧠 Technical Expertise
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+### 🤖 AI & Machine Learning
 
-</div>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
 
-**Machine Learning**
 - Supervised & Unsupervised Learning
-- Classification and Regression
-- Clustering and Predictive Modelling
-- Model Training and Performance Evaluation
-- Cross-Validation and Train-Test Split
-- Accuracy, Precision, Recall and F1-Score
-- Confusion Matrix
+- Classification & Regression
+- Clustering
+- Predictive Modelling
+- Model Evaluation
 
-## 📊 Data Science & Analytics
+</td>
+<td width="50%" valign="top">
 
-<div align="center">
+### 📊 Data Science & Analytics
 
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/>
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
 
-</div>
-
-- Exploratory Data Analysis (EDA)
-- Data Preprocessing and Cleaning
+- Exploratory Data Analysis
+- Data Cleaning & Processing
 - Feature Engineering
 - Statistical Analysis
-- Data Visualization
-- Principal Component Analysis (PCA)
-- Customer Segmentation and Pattern Analysis
+- Data Visualization & PCA
 
-## 💻 Programming Languages
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
+### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,js,mysql&theme=dark" alt="Python, JavaScript and MySQL"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 
-</div>
+</td>
+<td width="50%" valign="top">
 
-- Python
-- JavaScript
-- SQL
+### 🗄️ Databases
 
-## 🗄️ Databases
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
 
-<div align="center">
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="MySQL and MongoDB"/>
+### ⚙️ Development Tools & Technologies
 
-</div>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
 
-- MySQL
-- MongoDB
-
-## ⚙️ Development Tools & Technologies
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,jupyter,vscode,react,nodejs&theme=dark" alt="Development tools and technologies"/>
-
-</div>
-
-- Git and GitHub
-- Docker
-- Jupyter Notebook
-- VS Code
-- React and Node.js
-
+</td>
+</tr>
+</table>
